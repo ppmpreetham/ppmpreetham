@@ -10,8 +10,8 @@ If my code has helped you, please consider [sponsoring me](https://www.github.co
 ## Featured
 
 * [fastrapi](https://github.com/ppmpreetham/fastrapi) - High-performance web framework (6x faster than FastAPI)
+* [BUI](https://github.com/ppmpreetham/BUI) - Blender's GPU accelerated UI, decoupled)
 * [Argon](https://github.com/re-juvenate/argon) - Simulate your AWS architecture before production does
-* [pyo3-nest](https://github.com/ppmpreetham/pyo3-nest) - Ergonomic macro DSL for declaring deeply nested submodules in PyO3 without boilerplate.
 * [DOMOxide](https://github.com/ppmpreetham/domoxide) - (45x faster Ultra fast XSS sanitizer than DOMPurify)
 * [zopra](https://github.com/ppmpreetham/zopra) - Leptos like declarative UI framework with React style syntax that compiles down to GPUI.
 * [polyring](https://github.com/ppmpreetham/polyring) - Async cross platform I/O ring API for Linux and Windows APIs.
@@ -26,6 +26,10 @@ If my code has helped you, please consider [sponsoring me](https://www.github.co
 
 * [syzygy](https://github.com/ppmpreetham/syzygy) - A Burp Suite Alternative written in my own framework, Zopra
 * [vesperplusplus](https://github.com/ppmpreetham/vesperplusplus) - High-concurrency Rust port of the Vesper OSINT engine for raw throughput.
+
+### Interop
+* [pyo3-nest](https://github.com/ppmpreetham/pyo3-nest) - Ergonomic macro DSL for declaring deeply nested submodules in PyO3 without boilerplate.
+* [pyaio](https://github.com/ppmpreetham/pyaio) - A ring buffer for Pyo3 interop
 
 ### Python
 
