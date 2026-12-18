@@ -11,6 +11,9 @@ If my code has helped you, please consider [sponsoring me](https://www.github.co
 
 * [fastrapi](https://github.com/ppmpreetham/fastrapi) - High-performance web framework (6x faster than FastAPI)
 * [BUI](https://github.com/ppmpreetham/BUI) - Blender's GPU accelerated UI, decoupled)
+* [Raddle](https://github.com/ppmpreetham/raddle) - Gradle, but faster
+* [plonk.](https://github.com/ppmpreetham/plonk) - A SkyDive alternative, for any agent
+* [rivule(t)](https://github.com/ppmpreetham/rivule) - Debezium, without the JVM
 * [Argon](https://github.com/re-juvenate/argon) - Simulate your AWS architecture before production does
 * [DOMOxide](https://github.com/ppmpreetham/domoxide) - (45x faster Ultra fast XSS sanitizer than DOMPurify)
 * [zopra](https://github.com/ppmpreetham/zopra) - Leptos like declarative UI framework with React style syntax that compiles down to GPUI.
